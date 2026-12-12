@@ -5,7 +5,7 @@
 ## Team Members
 * **Joseph Fong** — Student ID: `[113237200]`
 * **Manav Sharma** — Student ID: `[115631244]`
-* **[Member 3 Full Name]** — Student ID: `[123456789]`
+* **[Felix Mateus]** — Student ID: `[124372269]`
 
 ---
 
