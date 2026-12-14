@@ -20,7 +20,7 @@ In November and December 2026, Canadian cybersecurity officials and major organi
 ---
 
 ## Presentation Video
-* **YouTube Video Link:** [Paste your PUBLIC YouTube link here] *(Duration: 2:30–3:00 minutes | Live human voiceover only)*
+* **YouTube Video Link:** [https://www.youtube.com/watch?v=pr73wXLsXPc] *(Duration: 2:30–3:00 minutes | Live human voiceover only)*
 
 ## Final Discussion Question
 > **As autonomous AI agents begin launching cyberattacks faster than humans can react, should companies and governments be allowed to deploy equally autonomous "counter-hack" AI agents without human approval?**
